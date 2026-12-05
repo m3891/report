@@ -1,33 +1,27 @@
 The Wire
 ========
 
-//The Wire//2100Z December 3, 2026//
+//The Wire//2300Z December 4, 2026//
 //ROUTINE//
-//BLUF: MAJOR TECH COMPANIES RELEASE JOINT STATEMENT ON CRYPTOGRAPHY CONCERNS, EXACT THREATS NOT SPECIFIED. WAVE OF TERROR ATTACKS STRIKES WEST BANK, AS ISRAELI CITIZENS BURN AND VANDALIZE MULTIPLE CHRISTIAN CHURCHES OVERNIGHT.//
+//BLUF: EXPLOSION REPORTED AT MAJOR RUSSIAN ATOMIC RESEARCH FACILITY. ACTIVIST CONDUCTS LEAFLET DROP IN CUBA. DOORDASH REPORTS DATA BREACH, CUSTOMER DATA COMPROMISED.//
 
  -----BEGIN TEARLINE-----
 
 -International Events-
 
-Middle East: Overnight a series of attacks were conducted at multiple Christian churches throughout the West Bank. Last night, Israeli settlers set fire to at least two Christian churches, and vandalized approximately four other Holy sites and one monastery.
+Russia: Overnight, an explosion was reported at the All-Russian Scientific Research Institute of Experimental Physics. This facility produces the bulk of research for Russia's arsenal of nuclear weapons, and is located within the closed-city of Sarov. Due to the extreme secrecy present throughout this city, the exact facility that was affected is not known, however a total of 5x workers were killed. Russia claims the incident did not involve the storage facilities for nuclear weapons, and no radiological material was released.
 
-Analyst Comment: Graffiti spray painted on the side of some of these churches indicates that Christians were deliberately targeted for religious reasons. At the Greek Melkite Catholic Church in Taybeh, the attackers spray painted the words "Religious War" at the front entrance to the church, in addition to desecrating the iconography within the church itself. Geographically, these attack sites are not located near each other, and initial reports indicate that they were hit all around the same time. As a result, it is likely that this was a coordinated series of attacks, and not one group of individuals.
+Cuba: This morning a small aircraft was observed dropping leaflets over Havana. The leaflets as recovered by locals contain messages urging independence and/or revolution. The pilot has been identified as Steven Mylrea (a Canadian national), who used a kit-built aircraft to carry out the operation from southern Florida.
 
 -HomeFront-
 
-Texas: On Tuesday, arson attacks were reported at two Mosques near McAllen. The Rio Grande Valley Islamic Center of Weslaco and the Al Khair Islamic Society of RGV in Edinburg were set alight before sunrise Tuesday morning. No suspects have been identified or arrested, however at least one individual was observed on surveillance footage carrying out at least one of the attacks.
-
-United States: Overnight, concerning developments partially came to light in the field of cryptography, with several major companies and high-profile figures making major (but vague) statements over the past few days. Google, Amazon, Oracle, Apple, Microsoft, OpenAI, Anthropic, and Cloudflare issued a joint statement yesterday, urging the entire world to switch to quantum-proof encryption as soon as possible. The NSA also released a statement advising an "immediate" transition to post-quantum cryptography, however a second press release directly contradicts the level of concern with the first one, stating that there is no immediate threat.
+USA: Last night DoorDash reported a data breach, which resulted in malign actors compromising customer data. The breach took place from October to November, and affected customers in North America and Australia. DoorDash stated that no credit card information was breached, but customer's home addresses, phone numbers, and emails were compromised by malign actors.
 
 -----END TEARLINE-----
 
-Analyst Comment: Continuing the tale as old as time, a frequent marketing tactic is to make it seem like a problem is more dire than it is, in order to sell the cure. This is especially true among the frontier AI companies, who frequently imply that their models are so good that they're actually a security risk. This morning, many normal, non-tech people woke up to mass panic in the media, and are wondering what is going on. In short, serious developments are taking place in the world of cryptography, even though we don't know exactly what is happening.
+Analyst Comment: Even without knowing most of the details, the incident in Sarov is concerning due to the strategic importance of this city. The facility where the blast occurred is colloquially referred to as "Los Arzamas" due to Arzamas-16 being the formerly secret Russian codename for this complex, and because it's Russia's version of Los Alamos National Laboratory. Russia built their first nuclear weapons at this facility, and even to this day it is a closed-city...special government permission is needed to even go into the district where the city is located. Just to the south of the research center where the explosion took place, is a series of weapons storage bunkers where Russia stockpiles many of her nuclear weapons, and the entire region is bristling with some of Russia's most serious weapons production facilities.
 
-Over the past few months, something has the upper echelons of the tech industry spooked; clearly they have either seen something or made discoveries of their own, which they think are big deal that may impact the very nature of internet security and encryption as we know it. Cloudflare's CEO Mathew Prince posted a series of alarming statements last night, which seemed fairly serious in terms of severity, while also not really clarifying anything. There are ways of securely publishing threat advisories with very clear threat models to the public, and freaking out on social media is not it.
-
-Right now, we have to make major decisions based on very little information. It is quite likely that last night's hysteria was purely a marketing drive, building on the vague security fears that have been growing in the tech sector (and government) over the past few months. As of Cloudflare's post on X at 7:23AM today, the "it's just marketing" theory bears some weight. However, due to the uncertainty it's also possible that events are on the horizon that might affect the nature of the internet as we know it. Encryption might be broken, or it might not...nobody is saying, but the implication is that AI-assisted computing efforts might be breaking encryption that was previously not possible.
-
-As far as what the average person can do, the answer is absolutely nothing yet. Even server admins can't really do much at the moment, as the solution is not quite as simple as just making a more complicated password. We don't even really know what's wrong, much less any idea of how to fix it. On the other hand, considering the magnitude and recent acceleration of issues in the tech sector, abysmal comms and deceptive marketing hype do not explicitly mean that the threat is entirely fake. Concerns could be genuine, but due to the past few months of trust eroding with the companies that manage the backbone of the internet itself, more details will be needed before mitigation efforts can be applied with any sort of reliability or certainty.
+Regarding the incident itself, Russian sources have not specified exactly what happened, however Russian social media accounts are suggesting it may have been the result of the mishandling of explosives during the manufacturing process. On the other hand, some locals claim that this incident was the result of a Ukrainian drone strike, which bears some weight as two drone strikes were also reported in the general area around the same time (though it's not clear as to if the Sarov facility was hit). If the drone strike theory is true, this would be an exceptionally grave development which will have lasting consequences, as conflict between Russia and NATO continues to become increasingly more open and direct.
 
 Analyst: S2A1
 Research: https://publish.obsidian.md/s2underground
