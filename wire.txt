@@ -1,27 +1,33 @@
 The Wire
 ========
 
-//The Wire//2300Z December 4, 2026//
+//The Wire//2100Z December 7, 2026//
 //ROUTINE//
-//BLUF: EXPLOSION REPORTED AT MAJOR RUSSIAN ATOMIC RESEARCH FACILITY. ACTIVIST CONDUCTS LEAFLET DROP IN CUBA. DOORDASH REPORTS DATA BREACH, CUSTOMER DATA COMPROMISED.//
+//BLUF: JIE CAI LIANG SUCCUMBS TO WOUNDS SUSTAINED DURING SUBWAY ATTACK, MASS PROTESTS CARRIED OUT IN RESPONSE. HOUTHI TARGETING AGAIN STRIKES FINANCIAL SECTOR OF RIYADH. CENTCOM CONFIRMS F-16 SHOOTDOWN WAS THE RESULT OF FRIENDLY FIRE.//
 
  -----BEGIN TEARLINE-----
 
 -International Events-
 
-Russia: Overnight, an explosion was reported at the All-Russian Scientific Research Institute of Experimental Physics. This facility produces the bulk of research for Russia's arsenal of nuclear weapons, and is located within the closed-city of Sarov. Due to the extreme secrecy present throughout this city, the exact facility that was affected is not known, however a total of 5x workers were killed. Russia claims the incident did not involve the storage facilities for nuclear weapons, and no radiological material was released.
+Caribbean: On Sunday, USSOUTHCOM conducted another kinetic strike on a fastboat somewhere in the Caribbean. Two individuals were killed during the strike.
 
-Cuba: This morning a small aircraft was observed dropping leaflets over Havana. The leaflets as recovered by locals contain messages urging independence and/or revolution. The pilot has been identified as Steven Mylrea (a Canadian national), who used a kit-built aircraft to carry out the operation from southern Florida.
+Saudi Arabia: Houthi targeting continued over the weekend, with the Al Faisaliah Tower in Riyadh being struck by a drone. Houthi forces also claimed to have struck several other oil depots and energy production sites throughout Saudi Arabia overnight, however the exact locations of these strikes is not yet confirmed.
+
+Analyst Comment: Ansar Allah previously announced this tower would be attacked, and despite the advanced warning, Saudi missile defenses were unable to intercept the drones that routinely target the heart of their main financial district. As a result, the attacks on Riyadh have become increasingly more serious, with Ansar Allah now regularly striking very expensive skyscrapers throughout the city.
 
 -HomeFront-
 
-USA: Last night DoorDash reported a data breach, which resulted in malign actors compromising customer data. The breach took place from October to November, and affected customers in North America and Australia. DoorDash stated that no credit card information was breached, but customer's home addresses, phone numbers, and emails were compromised by malign actors.
+Florida: Following the leaflet drop operation conducted in Cuba on Friday, the pilot who conducted the flight is now missing. Steven Mylrea's plane was reported missing after possibly crashing somewhere in the Florida everglades. The National Park Service is currently conducting a search of the aircraft's last known location, which is a wide search area due to Mylrea flying very close to the ground and out of radar coverage range.
+
+New York: On Friday, Jie Cai "Jacky" Liang died of wounds suffered during an attack on the subway in Brooklyn two weeks ago. On November 25th, Liang was traveling on the subway when he was randomly attacked by a mob of black "youths", who proceeded to beat him severely. Liang was left paralyzed and on life support since the attack, before succumbing to his wounds on Friday.
+
+Analyst Comment: This attack sparked mass protests throughout the Asian community, with major demonstrations being undertaken nationwide to bring awareness to the nature of black crime, which is by no means a new revelation. The suspects in this case have only been identified by age, as they are allegedly underage. A Tanner-Whitehouse bone age survey will be needed to confirm their actual ages, but so far the claim is that the lead suspect who stomped a man to death is twelve years old. At that age, the maximum penalty for what he's currently been charged with is 18 months of juvenile detention, and as a result he'll be free by the time he's 14 and this murder will not go on his permanent record.
 
 -----END TEARLINE-----
 
-Analyst Comment: Even without knowing most of the details, the incident in Sarov is concerning due to the strategic importance of this city. The facility where the blast occurred is colloquially referred to as "Los Arzamas" due to Arzamas-16 being the formerly secret Russian codename for this complex, and because it's Russia's version of Los Alamos National Laboratory. Russia built their first nuclear weapons at this facility, and even to this day it is a closed-city...special government permission is needed to even go into the district where the city is located. Just to the south of the research center where the explosion took place, is a series of weapons storage bunkers where Russia stockpiles many of her nuclear weapons, and the entire region is bristling with some of Russia's most serious weapons production facilities.
+Analyst Comment: Following up on the F-16 shootdown incident that took place in the Strait of Hormuz on Friday, CENTCOM has confirmed that the incident was the result of friendly fire. It is not clear as to why Identification, Friend-or-Foe (IFF) systems were unable to prevent this targeting mishap. Ever since the Vietnam era, most modern military forces have had technology that prevents fighter jets from shooting each other down. Unconfirmed initial reporting (probably leaks from within the Pentagon) have suggested that several American fighter aircraft were attempting to shoot down many different Iranian drones, and during the fog of war, a missile mistakenly changed it's target and accidentally targeted an American aircraft. Wars are very kinetic, and drones and missiles fill the skies throughout the region every single night, so it is surprising that this hasn't happened more often.
 
-Regarding the incident itself, Russian sources have not specified exactly what happened, however Russian social media accounts are suggesting it may have been the result of the mishandling of explosives during the manufacturing process. On the other hand, some locals claim that this incident was the result of a Ukrainian drone strike, which bears some weight as two drone strikes were also reported in the general area around the same time (though it's not clear as to if the Sarov facility was hit). If the drone strike theory is true, this would be an exceptionally grave development which will have lasting consequences, as conflict between Russia and NATO continues to become increasingly more open and direct.
+Separately, the Department of War has decided to change the term "Friendly Fire" to "Incorrect Targeting", due to the incident. Historically and doctrinally speaking, the term "Friendly Fire" is not called such because the missiles have an endearing fondness for the target, but because Friendly Forces are the belligerents responsible for the targeting effort. Otherwise, the term "Fratricide" also applies in some communities (such as the infantry) so there are more doctrinal phrases on the books already. However, due to the embarrassment caused by this incident, the Pentagon is changing widely-used terminology to be more vague and confusing...something that would be wise to avoid when lives are on the line. Nevertheless, the order has been issued and thousands of warfare manuals and publications will now have to be updated with the more diverse and inclusive terminology.
 
 Analyst: S2A1
 Research: https://publish.obsidian.md/s2underground
