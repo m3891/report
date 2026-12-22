@@ -1,31 +1,27 @@
 The Wire
 ========
 
-//The Wire//2300Z December 18, 2026//
+//The Wire//2000Z December 21, 2026//
 //ROUTINE//
-//BLUF: HEAVY TARGETING OF MERCHANT SHIPPING IN PERSIAN GULF CONTINUES AS BUSH CSG DEPLOYMENT EXTENDED AGAIN. USA BEGINS APPLYING MORE PRESSURE ON CUBA, WITH POTENTIAL MILITARY ASPIRATIONS STARTING TO EMERGE IN THE CARIBBEAN.//
+//BLUF: HORMUZ TARGETING CONTINUES TO ESCALATE. SEATTLE HIT BY ICE STORM, MANY CITY RESIDENTS WITHOUT POWER.//
 
  -----BEGIN TEARLINE-----
 
 -International Events-
 
-Middle East: Targeting continued throughout the region, as Iran struck several more tankers in the Gulf overnight. Locals report over 30x Anti-Ship Cruise Missiles (ASCMs) being launched from the coastal regions of Iran overnight, though the success rate of these specific missile strikes is unknown. Somewhat relatedly, this morning Iran published several propaganda videos, claiming to show their increased efforts to mine the Strait of Hormuz. Throughout the day, several ships have been visually observed to be damaged, though the exact munition types involved in these strikes are not known.
+Middle East: The Persian Gulf remains a very intense warzone, as Iranian strikes on commercial shipping continued over the weekend. Approximately 6x tankers were struck overnight in the Strait of Hormuz, and off the coast of Basra, which resulted in serious damage to several ships. 
 
-Analyst Comment: A few days ago, the families of the crew onboard the USS *GEORGE H.W. BUSH* (CVN-77) CSG received a letter from the commander stating that the *BUSH* had been extended for a third time, and will remain deployed in the Middle East for an unspecified amount of time. The *BUSH* has already been at sea for 8 months, and a few months ago SECNAV Hung Cao stated that the Navy would be going to longer deployments of roughly a year. The extension of the *BUSH* aligns with this new scheduling posture.
+Analyst Comment: Iranian forces have also continued to claim that they have routinely been able to lay sea mines in the southern Omani channel. Though it is challenging to verify, there is probably some truth to these claims, as several vessels have exhibited combat damage indicative of a mine strike, either of the Limpet type, or the standard contact variety. However, the overwhelming majority of ships are still being struck with cruise missiles, as well as drones.
 
 -HomeFront-
 
-Cyber: Malign actors continue to target critical financial infrastructure around the United States. This morning, attacks on major banking institutions continued, and the State Department took some of their services offline due to cyberattacks by malign actors.
-
-Analyst Comment: As a reminder, the timing of many cyberattacks is not known, as many companies and government agencies alike do not immediately notify the public of an attack. As a result, what seem to be new cyberattacks are often from weeks ago, as the notices are sometimes retroactive.
+Washington: Overnight a surprise ice storm descended on Seattle, which caused widespread traffic accidents and power outages throughout the city. As of this morning a few hundred thousand people remain without power, and many vehicles remain stranded on roadways around the city. Separately, a fire was reported onboard an aircraft at Seattle-Tacoma International Airport (SEA), which damaged one aircraft on the ground.
 
 -----END TEARLINE-----
 
-Analyst Comment: In the Caribbean, indications and warnings are stacking up to suggest that the United States is more seriously considering pivoting military aspirations to Cuba. Havana has been on the menu for a while, but over the past few weeks very early preparations have begun to apply more pressure to the Cuban government. For several weeks, the White House has been urging high-ranking Cuban officials to depart the country and take exile in Turkey, so that the United States can set up a more friendly puppet regime similar to that which has taken place in Venezuela.
+Analyst Comment: So far, the petroleum sector at large has not caught up to the sharp increase in Iranian targeting throughout the region. In the short term, the combination of American SPR releases and the oil that's already afloat on tankers heading to their destinations around the world, are probably the major factors for why oil continues to remain comparatively cheap. However, in the long term, the talk around the energy markets is continuing to center around the "oil glut" theory, namely that the world will have a large surplus of oil next spring. Additionally, there is some evidence that crude remaining comparatively low has nothing to do with the reality of the Gulf...it could be a liquidity issue in the wider stock market that is tangentially affecting fuel prices. While these theories do not necessarily match with the situation on the ground, it might explain why oil remains low: More ships are getting struck right now than when the war first started, and yet everyone is pretending like everything is fine.
 
-At this early stage, it's challenging to determine if the White House is genuinely interested in potential military action in Cuba; this could all just be posturing for some reason, or a distraction from other conflicts or even domestic issues. However, the close proximity of Cuba to Florida also makes it hard to have any form of early warning. If military action were to be on the menu...one day a lot of planes might take off from MacDill, and neither we nor the Cubans will have any warning. Similarly, the United States already has a military presence in Cuba....Gitmo. And over the past few days, a lot of conventional US Army "training" exercises have been observed by locals, being carried out in the vicinity of the American base.
-
-On the information front, several mainstream media outlets got wind of more serious military planning efforts that are allegedly being considered by the Pentagon. Most of the reporting thus far is based on loose indicators and not really that helpful for determining what might happen over the next few weeks. The strategic vision for what the United States seeks to achieve in Cuba is not entirely clear, but generally appears to be similar to the Venezuelan conflict...the US wants regime change in Cuba, for a variety of reasons. As to whether or not these plans will be formulated into something more serious, only time will tell and the events of the past few weeks are merely the early warning indicators that military options are being considered. As time goes on, increased focus on the Cuban situation would be worthwhile, as a shooting war 90 miles off the coast of Florida would likely present direct threats to the homeland. Right now, it's all just rhetoric and posturing. However, over the past two years both of the two main conflicts pursued by the United States (Venezuela and Iran) did come to fruition. The same loud voices that urged both conflicts are also urging military intervention in Cuba, so as outlandish as it would seem right now, some form of operation cannot be ruled out.
+The petroleum market is certainly a complicated enterprise, and despite the combination of factors that are keeping fuel prices low for now, drones and missiles have the final say over the spreadsheets. The targeting of merchant shipping does not appear to be lessening anytime soon, and tanker vessels eating cruise missiles every night is not a sustainable plan to stabilize the global petroleum market.
 
 Analyst: S2A1
 Research: https://publish.obsidian.md/s2underground
