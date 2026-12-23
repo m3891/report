@@ -1,27 +1,31 @@
 The Wire
 ========
 
-//The Wire//2000Z December 21, 2026//
+//The Wire//2300Z December 22, 2026//
 //ROUTINE//
-//BLUF: HORMUZ TARGETING CONTINUES TO ESCALATE. SEATTLE HIT BY ICE STORM, MANY CITY RESIDENTS WITHOUT POWER.//
+//BLUF: STRATEGIC PETROLEUM RESERVE ON TRACK TO REACH NEXT EMERGENCY MILESTONE BY END OF YEAR. USA STRIKES IRANIAN LEADERSHIP IN IRAQ, IRAN RETALIATES BY STRIKING AMERICAN BASE IN KUWAIT. CYBERATTACKS CONTINUE AROUND THE UNITED STATES.//
 
  -----BEGIN TEARLINE-----
 
 -International Events-
 
-Middle East: The Persian Gulf remains a very intense warzone, as Iranian strikes on commercial shipping continued over the weekend. Approximately 6x tankers were struck overnight in the Strait of Hormuz, and off the coast of Basra, which resulted in serious damage to several ships. 
+Middle East: Yesterday afternoon, the United States carried out a kinetic strike in Iraq, targeting a vehicle containing 3x IRGC officials, and one senior official of Kata'ib Hezbollah, the main Iranian-backed Shia militia group operating in Iraq. The vehicle was struck on the Baghdad-Basra highway in the province of Dhi Qar, and resulted in all four inhabitants being killed. In response, Iranian forces carried out a series of missile attacks targeting the Patriot battery at Ali Al Salem Airbase in Kuwait.
 
-Analyst Comment: Iranian forces have also continued to claim that they have routinely been able to lay sea mines in the southern Omani channel. Though it is challenging to verify, there is probably some truth to these claims, as several vessels have exhibited combat damage indicative of a mine strike, either of the Limpet type, or the standard contact variety. However, the overwhelming majority of ships are still being struck with cruise missiles, as well as drones.
+Persian Gulf: Iranian targeting of merchant shipping has remained constant, with strikes targeting ships increasingly farther away from the Strait of Hormuz. After the past few days of strikes, some STS transfers have attempted to move farther south, with many ships now staging off the coast of Sohar, Oman. This effort has so far proven to be ineffective, as Iranian drones and missiles struck several vessels in this area overnight.
+
+Red Sea/HOA: The UKMTO issued a time-late report confirming that a tanker vessel was struck while pierside at the Jizan Oil Terminal. This vessel was struck two days ago, amid Houthi missile strikes on Saudi oil refineries.
+
+Israel: Domestic tensions have continued to increase in severity, as Netanyahu has continued to lead protests and civil unrest, with the self-stated goal of toppling Eisenkot's coalition. Riots are planned for the next few weeks, as Netanyahu and his former cabinet members continue the pressure on the newly formed government.
 
 -HomeFront-
 
-Washington: Overnight a surprise ice storm descended on Seattle, which caused widespread traffic accidents and power outages throughout the city. As of this morning a few hundred thousand people remain without power, and many vehicles remain stranded on roadways around the city. Separately, a fire was reported onboard an aircraft at Seattle-Tacoma International Airport (SEA), which damaged one aircraft on the ground.
+USA: Around the nation, cyberattacks and disruptions continue among private companies and government agencies alike. This morning the US Postal Service reported a cyberattack resulting in the breaching of customer data, such as payment details and personal information. Separately, the outage and cessation of unemployment benefits in dozens of states has entered it's third week, with Kansas being the latest state to declare a state of emergency due to cyberattacks taking their benefits portals offline.
+
+Analyst Comment: This outage is not getting a lot of press, but anytime federal benefits programs are offline for three weeks, and payments cannot be made, this is an exceptionally serious situation due to the timing of these attacks taking place during the holiday season.
 
 -----END TEARLINE-----
 
-Analyst Comment: So far, the petroleum sector at large has not caught up to the sharp increase in Iranian targeting throughout the region. In the short term, the combination of American SPR releases and the oil that's already afloat on tankers heading to their destinations around the world, are probably the major factors for why oil continues to remain comparatively cheap. However, in the long term, the talk around the energy markets is continuing to center around the "oil glut" theory, namely that the world will have a large surplus of oil next spring. Additionally, there is some evidence that crude remaining comparatively low has nothing to do with the reality of the Gulf...it could be a liquidity issue in the wider stock market that is tangentially affecting fuel prices. While these theories do not necessarily match with the situation on the ground, it might explain why oil remains low: More ships are getting struck right now than when the war first started, and yet everyone is pretending like everything is fine.
-
-The petroleum market is certainly a complicated enterprise, and despite the combination of factors that are keeping fuel prices low for now, drones and missiles have the final say over the spreadsheets. The targeting of merchant shipping does not appear to be lessening anytime soon, and tanker vessels eating cruise missiles every night is not a sustainable plan to stabilize the global petroleum market.
+Analyst Comment: Currently, the American Strategic Petroleum Reserve sits at 259.4 million barrels in total, after being drawn down another 3.7 million barrels last week. At the current rate of drain of roughly 3-4 million barrels per week, the United States is approximately two weeks away from hitting the statutory floor of 252.4 million barrels. The SPR has not been this low since it was first filled up to this level, and when the level drops below the legal limit, the White House will have to issue a Severe National Emergency Declaration in order to keep drawing down the crude stockpile at that point. The same exact concerns of a few months ago are now coming to fruition, as the United States approaches another milestone in the war: ships are getting struck harder and more frequently than the opening phases of the war, and the strategic petroleum stockpile is on track to result in a formalized emergency before the end of the year.
 
 Analyst: S2A1
 Research: https://publish.obsidian.md/s2underground
