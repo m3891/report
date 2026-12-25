@@ -1,31 +1,23 @@
 The Wire
 ========
 
-//The Wire//2300Z December 22, 2026//
-//ROUTINE//
-//BLUF: STRATEGIC PETROLEUM RESERVE ON TRACK TO REACH NEXT EMERGENCY MILESTONE BY END OF YEAR. USA STRIKES IRANIAN LEADERSHIP IN IRAQ, IRAN RETALIATES BY STRIKING AMERICAN BASE IN KUWAIT. CYBERATTACKS CONTINUE AROUND THE UNITED STATES.//
+//The Wire//Christmas Eve, December 24, 2026//
+//PRECEDENCE: MERRY, FESTIVE, AND JOLLY//
+//BLUF: SANTA CLAUS DEPARTS NORTH POLE FOR HIS ANNUAL TRIP AROUND THE WORLD.//
 
  -----BEGIN TEARLINE-----
 
 -International Events-
 
-Middle East: Yesterday afternoon, the United States carried out a kinetic strike in Iraq, targeting a vehicle containing 3x IRGC officials, and one senior official of Kata'ib Hezbollah, the main Iranian-backed Shia militia group operating in Iraq. The vehicle was struck on the Baghdad-Basra highway in the province of Dhi Qar, and resulted in all four inhabitants being killed. In response, Iranian forces carried out a series of missile attacks targeting the Patriot battery at Ali Al Salem Airbase in Kuwait.
+Norway: Just a few minutes ago, the radar station on the island of Svalbard detected Santa's sleigh as he departed the North Pole, heading south. The radar operators were only able to see his sleigh on their screens for a moment, and Norwegian Air Force fighter aircraft were scrambled to escort Santa through their airspace. However, they were unable to catch up as Santa was traveling too fast, due to his sleigh flying at hypersonic speeds to visit every household around the world.
 
-Persian Gulf: Iranian targeting of merchant shipping has remained constant, with strikes targeting ships increasingly farther away from the Strait of Hormuz. After the past few days of strikes, some STS transfers have attempted to move farther south, with many ships now staging off the coast of Sohar, Oman. This effort has so far proven to be ineffective, as Iranian drones and missiles struck several vessels in this area overnight.
-
-Red Sea/HOA: The UKMTO issued a time-late report confirming that a tanker vessel was struck while pierside at the Jizan Oil Terminal. This vessel was struck two days ago, amid Houthi missile strikes on Saudi oil refineries.
-
-Israel: Domestic tensions have continued to increase in severity, as Netanyahu has continued to lead protests and civil unrest, with the self-stated goal of toppling Eisenkot's coalition. Riots are planned for the next few weeks, as Netanyahu and his former cabinet members continue the pressure on the newly formed government.
-
--HomeFront-
-
-USA: Around the nation, cyberattacks and disruptions continue among private companies and government agencies alike. This morning the US Postal Service reported a cyberattack resulting in the breaching of customer data, such as payment details and personal information. Separately, the outage and cessation of unemployment benefits in dozens of states has entered it's third week, with Kansas being the latest state to declare a state of emergency due to cyberattacks taking their benefits portals offline.
-
-Analyst Comment: This outage is not getting a lot of press, but anytime federal benefits programs are offline for three weeks, and payments cannot be made, this is an exceptionally serious situation due to the timing of these attacks taking place during the holiday season.
+Due to the installation of a special Extremely-Low Frequency (ELF) radio transmitter in his sleigh, Santa is able to coordinate special permission to fly through the various airspace closures around the world. This year, Santa's sleigh was also fitted with a new Networked Operational Electronic Launcher (NOEL) system, which provides missile defense and countermeasures in order to visit the more kinetic parts of the world. As a result, it is a good idea for all children to go to bed a little early tonight, to make sure that Saint Nicholas can arrive to share his generosity with everyone around the world. For those who wish to track Santa's location in real time, NORAD's Santa Tracker has been activated for this year, which can be found at www.noradsanta.org
 
 -----END TEARLINE-----
 
-Analyst Comment: Currently, the American Strategic Petroleum Reserve sits at 259.4 million barrels in total, after being drawn down another 3.7 million barrels last week. At the current rate of drain of roughly 3-4 million barrels per week, the United States is approximately two weeks away from hitting the statutory floor of 252.4 million barrels. The SPR has not been this low since it was first filled up to this level, and when the level drops below the legal limit, the White House will have to issue a Severe National Emergency Declaration in order to keep drawing down the crude stockpile at that point. The same exact concerns of a few months ago are now coming to fruition, as the United States approaches another milestone in the war: ships are getting struck harder and more frequently than the opening phases of the war, and the strategic petroleum stockpile is on track to result in a formalized emergency before the end of the year.
+Analyst Comment: Though dear old Saint Nicholas has his own plans for the evening, tonight a much older and grander reflection of history and Holy tradition is underway around the world: Christ is Born, and as we Glorify Him, today we receive a gift for which we did not ask. May we all rejoice that *today the Lord is born, the life and salvation of mankind!* (St. Macarius the Great).
+
+Merry Christmas to all, and to all a good night!
 
 Analyst: S2A1
 Research: https://publish.obsidian.md/s2underground
