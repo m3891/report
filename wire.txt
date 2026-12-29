@@ -1,23 +1,23 @@
 The Wire
 ========
 
-//The Wire//Christmas Eve, December 24, 2026//
-//PRECEDENCE: MERRY, FESTIVE, AND JOLLY//
-//BLUF: SANTA CLAUS DEPARTS NORTH POLE FOR HIS ANNUAL TRIP AROUND THE WORLD.//
+//The Wire//0900Z December 28, 2026//
+//PRIORITY//
+//BLUF: UNITED STATES CONDUCTS STRIKES IN HAVANA, CUBA.//
 
  -----BEGIN TEARLINE-----
 
 -International Events-
 
-Norway: Just a few minutes ago, the radar station on the island of Svalbard detected Santa's sleigh as he departed the North Pole, heading south. The radar operators were only able to see his sleigh on their screens for a moment, and Norwegian Air Force fighter aircraft were scrambled to escort Santa through their airspace. However, they were unable to catch up as Santa was traveling too fast, due to his sleigh flying at hypersonic speeds to visit every household around the world.
+Cuba: Overnight, the United States carried out a series of limited strikes in Havana. As per the press releases provided by the Pentagon and White House, the United States carried out several kinetic strikes in Havana, targeting warehouses allegedly containing offensive weaponized drones. The White House provided imagery of the drones that were reportedly being produced for attacks on either the United States or Naval Station Guantanamo Bay.
 
-Due to the installation of a special Extremely-Low Frequency (ELF) radio transmitter in his sleigh, Santa is able to coordinate special permission to fly through the various airspace closures around the world. This year, Santa's sleigh was also fitted with a new Networked Operational Electronic Launcher (NOEL) system, which provides missile defense and countermeasures in order to visit the more kinetic parts of the world. As a result, it is a good idea for all children to go to bed a little early tonight, to make sure that Saint Nicholas can arrive to share his generosity with everyone around the world. For those who wish to track Santa's location in real time, NORAD's Santa Tracker has been activated for this year, which can be found at www.noradsanta.org
+Concerning evacuations, China evacuated their Embassy in Havana last night, and various other Caribbean nations have begun urging their citizens to avoid Cuba for the time being. The FAA has also issued airspace advisories in southern Florida and in the vicinity of Gitmo. Otherwise, the US military buildup of forces in southern Florida remains substantial, with dozens of fighter aircraft, refueling tankers, and many other resources remaining on station, in the event this series of strikes transitions into a larger conflict.
 
 -----END TEARLINE-----
 
-Analyst Comment: Though dear old Saint Nicholas has his own plans for the evening, tonight a much older and grander reflection of history and Holy tradition is underway around the world: Christ is Born, and as we Glorify Him, today we receive a gift for which we did not ask. May we all rejoice that *today the Lord is born, the life and salvation of mankind!* (St. Macarius the Great).
+Analyst Comment: Battle damage assessments will take some time to develop, as the sunrise will reveal what targets were struck. However, considering the kinetic strikes targeted an adversary so close to the American homeland, it would be prudent to consider the implication that Cuban forces might launch some form of counterattack on the United States. A one-and-done strike may be the intention, but Cuba is a large nation and it's unlikely that 100% of drone threats are eliminated. The Pentagon claims to have struck drone manufacturing and storage facilities, but Cuba's national defense strategy relies heavily upon secret weapons caches all over the island.
 
-Merry Christmas to all, and to all a good night!
+In the modern era, drones can be broken down and hidden anywhere, so rooting out every last one is going to be an impossible task. As a result, it would be wise for Americans within the region to prepare for possible limited strikes within the United States, if Cuban forces (or their Russian/Chinese advisors) seek to retaliate. Even though limited strikes were clearly the goal, the enemy gets a vote, and kicking the hornet's nest in our own back yard has the potential for unintended consequences to affect homeland  defense moving forward.
 
 Analyst: S2A1
 Research: https://publish.obsidian.md/s2underground
